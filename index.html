@@ -1092,6 +1092,145 @@
       font-weight: 500;
     }
 
+    /* ───────────── 05-2 토스쇼핑 쉐어링크 ───────────── */
+    .toss-pick {
+      margin-top: clamp(30px, 4vw, 46px);
+      padding-top: clamp(24px, 3vw, 34px);
+      border-top: 1px solid var(--line);
+    }
+
+    .toss-pick-head {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+    }
+
+    .toss-pick-label {
+      margin: 0;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      color: var(--olive);
+    }
+
+    .toss-pick-sub {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--ink-faint);
+    }
+
+    .toss-card {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 2vw, 22px);
+      margin-top: 16px;
+      padding: clamp(14px, 1.6vw, 18px);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .toss-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(91, 107, 76, 0.32);
+      box-shadow: 0 26px 50px -34px rgba(30, 36, 32, 0.42);
+    }
+
+    .toss-thumb {
+      flex: 0 0 auto;
+      width: 92px;
+      height: 92px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #FFF;
+    }
+
+    .toss-thumb img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .toss-body {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+
+    .toss-tag {
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      line-height: 1.5;
+      color: var(--olive);
+      padding: 3px 10px;
+      border: 1px solid rgba(91, 107, 76, 0.28);
+      border-radius: 999px;
+      background: rgba(91, 107, 76, 0.05);
+    }
+
+    .toss-name {
+      font-family: var(--serif);
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1.5;
+      color: var(--ink);
+    }
+
+    .toss-meta {
+      font-size: 13px;
+      line-height: 1.7;
+      font-weight: 300;
+      color: var(--ink-soft);
+    }
+
+    .toss-go {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border: 1px solid rgba(91, 107, 76, 0.32);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: var(--olive-deep);
+      white-space: nowrap;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .toss-go svg {
+      width: 13px;
+      height: 13px;
+      transition: transform 0.25s ease;
+    }
+
+    .toss-card:hover .toss-go {
+      background: var(--olive-deep);
+      color: #F7F2E8;
+    }
+
+    .toss-card:hover .toss-go svg { transform: translate(3px, -3px); }
+
+    .toss-note {
+      margin: 16px 0 0;
+      font-size: 12.5px;
+      line-height: 1.85;
+      font-weight: 300;
+      color: var(--ink-faint);
+    }
+
     /* ───────────── 06 문의 ───────────── */
     .contact { text-align: center; }
 
@@ -1233,6 +1372,10 @@
       .benefit-grid { grid-template-columns: 1fr; gap: 12px; }
       .benefit-card { padding: 20px 18px; border-radius: 14px; }
       .benefit-name { font-size: 17.5px; }
+      .toss-card { flex-wrap: wrap; gap: 12px 14px; padding: 14px; }
+      .toss-thumb { width: 72px; height: 72px; border-radius: 10px; }
+      .toss-name { font-size: 16.5px; }
+      .toss-go { width: 100%; justify-content: center; }
       .channel-card { padding: 18px 16px; border-radius: 14px; }
       .channel-icon { width: 36px; height: 36px; border-radius: 10px; margin-bottom: 12px; }
       .channel-icon svg { width: 17px; height: 17px; }
@@ -1599,6 +1742,31 @@
           <strong>※ 이 링크를 통해 신청·구매 시 텐핑 활동을 통해 소정의 수수료를 제공받을 수 있습니다.</strong>
           캠페인 기간·혜택·조건은 광고주 사정에 따라 바뀌거나 조기 종료될 수 있으므로, 신청 전 각 페이지의 안내를 확인해 주세요.
         </p>
+
+        <!-- 토스쇼핑 쉐어링크 -->
+        <div class="toss-pick reveal">
+          <div class="toss-pick-head">
+            <p class="toss-pick-label">토스쇼핑 쉐어링크 · 오늘의 추천</p>
+            <p class="toss-pick-sub">가격과 쿠폰은 토스쇼핑 상품 페이지에서 바로 확인하실 수 있습니다.</p>
+          </div>
+
+          <a class="toss-card" href="https://toss.shopping/_m/B5ACdvIm" target="_blank" rel="noopener sponsored" aria-label="대천김 재래김 전장김 20g×10봉 토스쇼핑에서 보기 (새 창으로 열기)">
+            <span class="toss-thumb">
+              <img src="img/toss-daecheongim.jpg" alt="대천김 재래김 전장김 20g×10봉" width="92" height="92" loading="lazy">
+            </span>
+            <span class="toss-body">
+              <span class="toss-tag">김 · 반찬</span>
+              <span class="toss-name">대천김 재래김 전장김 20g×10봉</span>
+              <span class="toss-meta">평점 4.7 (리뷰 542) · 무료배송 · 토스쇼핑 조미김 인기 14위</span>
+            </span>
+            <span class="toss-go">
+              상품 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </span>
+          </a>
+
+          <p class="toss-note">※ 토스쇼핑 쉐어링크 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다. 상품의 가격과 쿠폰은 수시로 바뀌므로 상품 페이지에서 확인해 주세요.</p>
+        </div>
       </div>
     </section>
 
